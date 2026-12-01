@@ -1,0 +1,12 @@
+Set 64-bit GCC and NASM paths
+set PATH=C:\ProgramData\mingw64\mingw64\bin;C:\Program Files (x86)\SASM\NASM;%PATH%
+
+Assemble the x86-64 routine
+nasm -f win64 src\asm\convertInt2GrayScale.asm -o build\convertInt2GrayScale.o
+
+Build both the interactive app and the 30-run benchmark executable
+gcc -Wall -Wextra -Iinclude src\main.c build\convertInt2GrayScale.o -o bin\app.exe
+gcc -Wall -Wextra -O2 -Iinclude src\test\benchmark_test.c build\convertInt2GrayScale.o -o bin\test_app.exe
+
+bin\app.exe
+bin\test_app.exe
