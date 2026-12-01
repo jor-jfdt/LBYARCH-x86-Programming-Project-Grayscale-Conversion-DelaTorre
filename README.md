@@ -8,11 +8,11 @@ This program is connects the C language with x86 using SASM. The main output of 
 
 ## Benchmark Testing
 
-| Size | Pixels | Status | Avg Time (30 runs) Multiplication Precomputed | Division |
-| :--- | :--- | :--- | :--- | :--- | 
-| 10 x 10 | 100 px | PASS | 0.000357 ms | 0.001397 ms |
-| 100 x 100 | 10000 px | PASS | 0.025933 ms | 0.116320 ms |
-| 1000 x 1000 | 1000000 px | PASS | 2.481730 ms | 4.635820 ms |
+| Size | Pixels | Avg Time per Pixel | Avg Time using MULSD | Avg Time using DIVSD | Status |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 10 x 10 | 100 px | 3.57 ns | 0.000357 ms | 0.001397 ms | PASS |
+| 100 x 100 | 10000 px | 2.59 ns | 0.025933 ms | 0.116320 ms | PASS |
+| 1000 x 1000 | 1000000 px | 2.48 ns | 2.481730 ms | 4.635820 ms | PASS |
 
 ## Results Analysis
 
