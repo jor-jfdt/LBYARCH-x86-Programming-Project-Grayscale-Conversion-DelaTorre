@@ -6,7 +6,7 @@
 
 This program is connects the C language with x86 using SASM. The main output of the program is to convert the 8-bit unsigned integer values from images and convert it to 64-bit double precision values.
 
-## Controls
+## Benchmark Testing
 
 | Size | Pixels | Status | Avg Time (30 runs) |
 | :--- | :--- | :--- | :--- | 
@@ -24,4 +24,4 @@ insert here later
 
 ## Built With
 
-- **Language:** C
+- **Language:** C, Assembly
