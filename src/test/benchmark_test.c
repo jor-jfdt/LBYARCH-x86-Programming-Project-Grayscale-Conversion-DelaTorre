@@ -20,7 +20,11 @@ static void run_benchmark(size_t r, size_t c, LARGE_INTEGER f) {
 
     double total_ms = 0.0;
     int correctness_ok = 1;
-
+    
+    for (size_t i = 0; i < total_pixels; i++) {
+        input[i] = (uint8_t)(rand() % 256);
+    }
+    
     for (int run = 0; run < NUM_RUNS; run++) {
         LARGE_INTEGER t_start, t_end;
 

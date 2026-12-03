@@ -31,7 +31,6 @@ int main(void)
     for (int i = 0; i < r; i++) {
         for (int j = 0; j < c; j++) {
             int value;
-            // %d reads the integer; %*[,] skips a trailing comma if present
             if (scanf("%d", &value) != 1 || value < 0 || value > 255) {
                 fprintf(stderr, "Invalid value; enter an integer from 0 to 255.\n");
                 free(input_matrix);
